@@ -1,0 +1,33 @@
+{
+  "id": "map-desert",
+  "name": "Desert Base",
+  "version": "1.0.0",
+  "description": "Military desert combat map with sand dunes, bunkers and sun glare",
+  "author": "HACHIHI",
+  "environment": "desert",
+  "recommendedPlayers": 10,
+  "assets": {
+    "scene": "scene.glb",
+    "collision": "collision.glb",
+    "preview": "preview.webp"
+  },
+  "settings": {
+    "environment": "desert",
+    "fog": false,
+    "weather": "sunny",
+    "shadows": true,
+    "indoor": false
+  },
+  "spawnPoints": "spawns.json",
+  "lighting": "lighting.json",
+  "features": {
+    "rain": false,
+    "wind": true,
+    "dust": true,
+    "fog": false
+  },
+  "performance": {
+    "recommendedQuality": "balanced",
+    "maxVisibleEffects": 80
+  }
+}

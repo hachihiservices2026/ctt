@@ -1,0 +1,33 @@
+{
+  "id": "map-forest",
+  "name": "Highland Forest",
+  "version": "1.0.0",
+  "description": "Woodland tactical map with timber cabins, boulders and highland mist",
+  "author": "HACHIHI",
+  "environment": "forest",
+  "recommendedPlayers": 8,
+  "assets": {
+    "scene": "scene.glb",
+    "collision": "collision.glb",
+    "preview": "preview.webp"
+  },
+  "settings": {
+    "environment": "forest",
+    "fog": true,
+    "weather": "mist",
+    "shadows": true,
+    "indoor": false
+  },
+  "spawnPoints": "spawns.json",
+  "lighting": "lighting.json",
+  "features": {
+    "rain": false,
+    "wind": true,
+    "dust": false,
+    "fog": true
+  },
+  "performance": {
+    "recommendedQuality": "balanced",
+    "maxVisibleEffects": 80
+  }
+}

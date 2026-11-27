@@ -1,0 +1,15 @@
+{
+  "ambientIntensity": 0.7,
+  "sunIntensity": 1.15,
+  "sunColor": "#f4f6f8",
+  "fog": {
+    "enabled": false,
+    "color": "#b8c0c8",
+    "near": 50,
+    "far": 200
+  },
+  "shadows": {
+    "enabled": true,
+    "quality": "medium"
+  }
+}

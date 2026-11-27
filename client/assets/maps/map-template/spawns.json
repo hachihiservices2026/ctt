@@ -1,0 +1,42 @@
+{
+  "teamA": [
+    {
+      "id": "a1",
+      "position": [
+        -4,
+        0,
+        18
+      ],
+      "rotation": 0
+    },
+    {
+      "id": "a2",
+      "position": [
+        4,
+        0,
+        18
+      ],
+      "rotation": 0
+    }
+  ],
+  "teamB": [
+    {
+      "id": "b1",
+      "position": [
+        -4,
+        0,
+        -18
+      ],
+      "rotation": 180
+    },
+    {
+      "id": "b2",
+      "position": [
+        4,
+        0,
+        -18
+      ],
+      "rotation": 180
+    }
+  ]
+}

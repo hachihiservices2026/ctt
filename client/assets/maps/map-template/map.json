@@ -1,0 +1,33 @@
+{
+  "id": "map-template",
+  "name": "Template Map Pack",
+  "version": "1.0.0",
+  "description": "Khuôn mẫu chuẩn cho developer/AI tạo map mới — copy thư mục, đổi ID/tên và thay tài nguyên",
+  "author": "HACHIHI SDK",
+  "environment": "custom",
+  "recommendedPlayers": 8,
+  "assets": {
+    "scene": "scene.glb",
+    "collision": "collision.glb",
+    "preview": "preview.webp"
+  },
+  "settings": {
+    "environment": "custom",
+    "fog": false,
+    "weather": "clear",
+    "shadows": true,
+    "indoor": false
+  },
+  "spawnPoints": "spawns.json",
+  "lighting": "lighting.json",
+  "features": {
+    "rain": false,
+    "wind": false,
+    "dust": false,
+    "fog": false
+  },
+  "performance": {
+    "recommendedQuality": "balanced",
+    "maxVisibleEffects": 80
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "map-warehouse",
+  "name": "Industrial Warehouse",
+  "version": "1.0.0",
+  "description": "Close-to-mid quarters cargo warehouse with crates, catwalks and cover lanes",
+  "author": "HACHIHI",
+  "environment": "warehouse",
+  "recommendedPlayers": 10,
+  "assets": {
+    "scene": "scene.glb",
+    "collision": "collision.glb",
+    "preview": "preview.webp"
+  },
+  "settings": {
+    "environment": "warehouse",
+    "fog": false,
+    "weather": "clear",
+    "shadows": true,
+    "indoor": true
+  },
+  "spawnPoints": "spawns.json",
+  "lighting": "lighting.json",
+  "features": {
+    "rain": false,
+    "wind": false,
+    "dust": true,
+    "fog": false
+  },
+  "performance": {
+    "recommendedQuality": "balanced",
+    "maxVisibleEffects": 80
+  }
+}

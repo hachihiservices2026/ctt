@@ -1,0 +1,78 @@
+{
+  "teamA": [
+    {
+      "id": "a1",
+      "position": [
+        -6,
+        0,
+        24
+      ],
+      "rotation": 0
+    },
+    {
+      "id": "a2",
+      "position": [
+        -2,
+        0,
+        24
+      ],
+      "rotation": 0
+    },
+    {
+      "id": "a3",
+      "position": [
+        2,
+        0,
+        24
+      ],
+      "rotation": 0
+    },
+    {
+      "id": "a4",
+      "position": [
+        6,
+        0,
+        24
+      ],
+      "rotation": 0
+    }
+  ],
+  "teamB": [
+    {
+      "id": "b1",
+      "position": [
+        -6,
+        0,
+        -24
+      ],
+      "rotation": 180
+    },
+    {
+      "id": "b2",
+      "position": [
+        -2,
+        0,
+        -24
+      ],
+      "rotation": 180
+    },
+    {
+      "id": "b3",
+      "position": [
+        2,
+        0,
+        -24
+      ],
+      "rotation": 180
+    },
+    {
+      "id": "b4",
+      "position": [
+        6,
+        0,
+        -24
+      ],
+      "rotation": 180
+    }
+  ]
+}
